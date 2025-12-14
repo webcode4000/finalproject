@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>Alaska Northern Lights</title>
+     <link rel="stylesheet" href="styles.css" type="text/css">
+
+</head>
+<body>
+     <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="alaska.html">Alaska</a></li>
+            <li><a href="iceland.html">Iceland</a></li>
+            <li><a href="ireland.html">Ireland</a></li>
+            <li><a href="norway.html">Norway</a></li>
+        </ul>
+    </nav>
+<br>
+    <header>Chasing the Northern Lights in Alaska</header>
+
+    <br>
+    <br>
+   
+
+<div class="alaska-container">
+    <div class="alaska-images" id="image1">
+        <img class="alaska-image" src="Alaska.png" alt="Alaska Northern Lights" />
+        <p>In Alaska, the best place to see the northern lights is Fairbanks, 
+           as the Northern Lights shine the brightest in that area</p>
+    </div>
+    <div class="alaska-images" id="image2">
+        <img class="alaska-image" src="Alaska2.jpg" alt="Alaska Image 2" />
+        <p>Cross country skiing is great exercise and a way to figure out where you 
+            will want to be at night to check out the Northern Lights
+        </p>
+    </div>
+    <div class="alaska-images" id="image3">
+        <img class="alaska-image" src="Alaska3.jpg" alt="Alaska Image 3" />
+        <p>Take a hike or dog sled ride to learn the area better</p>
+    </div>
+    <div class="alaska-images" id="image4">
+        <img class="alaska-image" src="Alaska4.jpg" alt="Alaska Image 4" />
+        <p>Wildlife sightings are common. Visitors often see Bear and Moose</p>
+    </div>
+</div>
+    <footer> 
+        <p>TK 2025</p>
+    </footer>
+
+<!-- Here is some Javascript that changes the images from color to 
+ monochrome and back to color in a ease in manner. I had to go back
+ to the Javascript lesson and also w3schools and this still took 
+ a long time to get worked out, but the effect seems good. -->
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const images = document.querySelectorAll('.alaska-image');
+            let currentIndex = 0;
+
+        function fadeImages() {
+            images.forEach((img, index) => {
+             if (index === currentIndex) {
+                 img.classList.remove('monochrome');
+                 img.classList.add('visible');
+                   } 
+                   
+                   else {
+                     img.classList.add('monochrome');
+                        img.classList.remove('visible');
+                    }
+                });
+
+                currentIndex = (currentIndex + 1) % images.length;
+            }
+
+            fadeImages();
+            setInterval(fadeImages, 2000);
+        });
+    </script>
+</body>
+</html>

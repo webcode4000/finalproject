@@ -1,0 +1,381 @@
+
+/* this is just extre style code
+for the body if no background image is used. 
+Right now an image is being used for all 
+five backgrounds.
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 25px;
+    background-color: aliceblue;
+
+}
+    */
+
+body {
+   font-family: Arial, Helvetica, sans-serif;
+   margin: 0;
+   background-image: url('background5.jpg');
+   background-size: cover;
+   background-position: center;
+   background-repeat: no-repeat;
+}
+
+nav {
+    font-family: Arial, Helvetica, sans-serif;
+   /* possibly use background-color: aliceblue;*/
+    color: lightcyan;
+    padding: 10px;
+}
+
+nav ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    justify-content: flex-end;
+
+}
+nav ul li {
+    display: inline;
+    margin-right: 11px;
+}
+nav ul li a {
+    color: rgb(78, 255, 255);
+    text-decoration: none;
+}
+
+nav ul li a:hover {
+    color: lightcyan;
+}
+/*.   header if no background image is used, but currently using 
+an image as the background on all five pages.
+
+header {
+   color: blue;
+   text-align: center;
+   font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+   font-weight: 600;
+   font-size: 55px;
+   text-shadow: 3;
+   padding: 5px 0;
+   margin: 0;
+}
+*/
+
+header {
+   color: white;
+   text-align: center;
+   font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+   font-weight: 600;
+   font-size: 55px;
+   text-shadow: 3px 3px 5px rgba(0, 0, 0, 0.6);
+   padding: 20px 0;
+   margin: 0;
+}
+
+h1 {
+    text-align: center;
+}
+
+.placescontainer {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin: 20px 0;
+}
+.location {
+    background: lightcyan;
+    border: 2px solid mediumslateblue;
+    border-radius: 5px;
+    padding: 20px;
+    text-align: center;
+    transition: transform .5s, margin .5s;
+    width:300px;
+}
+.location:hover {
+    transform: scale(1.1) translateY(10px);
+    box-shadow: 0 4px 16px mediumblue;
+
+}
+.hovermessage {
+    display:none;
+    position: absolute;
+    bottom: -15%;
+    color:rgb(69, 255, 22);
+    text-align: center;
+}
+
+.location:hover .hovermessage {
+    display:block;
+}
+
+.locationimage {
+    max-width: 250px;
+    max-height: 250px;
+}
+.tablecontainer {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: nowrap;
+    margin: 20px;
+    text-align: center;
+}
+
+.alaska-container {
+    display: flex;
+    flex-direction: column;
+    margin: 40px;
+}
+
+.alaska-images {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+.alaska-image {
+    width: 100%; 
+    max-width: 400px; 
+    height: auto; 
+    border-radius: 8px;
+    padding-left: 20px; 
+    transition: filter 3s ease, opacity 3s ease;
+}
+
+.monochrome {
+    filter: grayscale(8);
+    opacity: 100;
+}
+
+.visible {
+    opacity: 3;
+}
+
+.alaska-container p {
+    color: lightblue; 
+    font-size: 25px; 
+    margin: 20px; 
+}
+
+#image1 {
+    border: .3px solid lightblue;
+    margin-bottom: 20px;
+}
+
+#image2 {
+    border: .3px solid lightgreen;
+    margin-bottom: 20px;
+}
+
+#image3 {
+    border: .3px solid lightcyan
+    ;
+    margin-bottom: 20px;
+}
+
+#image4 {
+    border: .3px solid lightgoldenrodyellow;
+    margin-bottom: 20px;
+}
+
+.iceland-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+    margin: 40px;
+}
+
+.iceland {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    max-width: 400px;
+}
+
+.iceland-image {
+    width: 333px; 
+    height: auto;  
+    max-width: 400px; 
+    height: auto; 
+    border-radius: 8px;
+    padding-left: 20px; 
+    transition: filter 3s ease, opacity 3s ease;
+}
+
+.iceland-container p {
+    color: lightblue; 
+    font-size: 25px; 
+    text-align: center; 
+    margin: 10px 0 0 0; 
+}
+.Icelandinformation {
+    background-color: rgba(0, 255, 204, .5);
+    color: darkblue; 
+    text-align: left; 
+    padding: 20px; 
+    margin: 20px auto; 
+    max-width: 800px; 
+    border-radius: 8px; 
+    font-size: 21px;
+    
+}
+.ireland-container {
+    display: flex;
+    flex-direction: column;
+    margin: 40px;
+}
+
+.ireland-images {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+.ireland-image {
+    width: 100%; 
+    max-width: 400px; 
+    height: auto; 
+    border-radius: 8px;
+    padding-left: 20px; 
+}
+
+.ireland-container p {
+    color: lightblue; 
+    font-size: 25px; 
+    margin: 20px; 
+}
+ 
+/*This is my Bootstrap for my
+4th page on Ireland*/
+
+.carousel-item {
+    height: 693px;
+}
+.carousel-item img {
+    height: 100%;
+    object-fit: cover;
+    width: 100%; 
+    margin: 0 auto; 
+}
+
+
+.norway-container {
+    color: lightblue;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+    margin: 40px;
+}
+
+.norway {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    max-width: 400px;
+    transition: transform 0.5s ease;
+}
+
+.norway:hover {
+    transform: scale(1.1) translateY(-5px);
+}
+
+.norway-image {
+    width: 333px; 
+    height: auto; 
+    border-radius: 8px; 
+    transition: transform 0.5s ease;
+}
+
+.norway-image:hover {
+    transform: scale(1.1) rotate(5deg);
+}
+
+.ireland-container p,
+.carousel-item p {
+    color: lightblue; 
+    font-size: 25px; 
+    margin: 20px; 
+}
+
+/*
+.norway-container p {
+    color: lightblue; 
+    font-size: 42px; 
+    text-align: center; 
+    margin: 10px 0 0 0; 
+}
+*/
+
+@keyframes slideIn {
+    from {
+        transform: translateX(-93%);
+        opacity: 0;
+    }
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+.banner {
+    background-color: rgba(0, 255, 204, .5); 
+    color: white;
+    text-align: center;
+    padding: 15px;
+    font-size: 20px;
+    width: 600px; 
+    margin: 20px auto; 
+    animation: slideIn 0.5s forwards;
+    border-radius: 10px; 
+    border: 2px solid rgba(255, 255, 255, 0.5);
+}
+
+
+footer {
+    position: relative;
+    font-family: Arial, Helvetica, sans-serif;
+    bottom: 0px;
+    height: 40px;
+    width: 100%;
+    font-size: 14px;
+    color:rgb(78, 255, 255);
+    text-align: center;
+}
+#contact {
+    padding-left: 20px;
+   color: aliceblue;
+
+}
+/* Below are the media selectors for responsiveness
+on a desktop, tablet, and mobile device. I chose
+sizes that were about what each device is since
+screen sizes vary across brands.*/
+
+@media (min-width: 1025px) {
+   header {
+      font-size: 55px;
+      padding: 20px 0;
+   }
+}
+
+@media (max-width: 1024px) and (min-width: 769px) {
+   header {
+      font-size: 40px;
+      padding: 15px 0;
+   }
+}
+
+@media (max-width: 768px) {
+   header {
+      font-size: 30px;
+      padding: 10px 0;
+   }
+}

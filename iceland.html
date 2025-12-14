@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>Iceland's Northern Lights</title>
+     <link rel="stylesheet" href="styles.css" type="text/css">
+
+</head>
+<body>
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="alaska.html">Alaska</a></li>
+            <li><a href="iceland.html">Iceland</a></li>
+            <li><a href="ireland.html">Ireland</a></li>
+            <li><a href="norway.html">Norway</a></li>
+        </ul>
+    </nav>
+
+    <br>
+
+    <header>Chasing the Northern Lights in Iceland</header>
+    
+    <br>
+    <br>
+
+ <div class="iceland-container">
+    <div class="iceland">
+        <img class="iceland-image" src="Iceland1.jpg" alt="Iceland Northern Lights"/>
+        <p>Iceland is one of the most ideal places on Earth to see the Northern Lights</p>
+    </div>
+    <div class="iceland">
+        <img class="iceland-image" src="Iceland2.jpg" alt="Snaefellsnes Peninsula"/>
+        <p>The Snaefellsnes Peninsula offers stunning views and access to 
+            the Northern Lights</p>
+    </div>
+    <div class="iceland">
+        <img class="iceland-image" src="Iceland3.jpg" alt="Iceland Landscapes"/>
+        <p>The landscape is like being on another planet</p>
+    </div>
+    <div class="iceland">
+        <img class="iceland-image" src="Iceland4.jpg" alt="Iceland Night Sky"/>
+        <p>In the winter, the skies are reflected on the snow</p>
+    </div>
+</div>
+
+<div class="Icelandinformation">
+    <p>Iceland is known for its amazing views of the Aurora Borealis. 
+        Here are five great reasons to travel to Iceland to catch the Northern Lights:</p>
+    <ol>
+        <li>Natural lanscapes like no other on Earth</li>
+        <li>Most areas are easily accessible to see the Northern Lights</li>
+        <li>Unique geothermal features, like the Blue Lagoon</li>
+        <li>Other things to visit like volcanoes and geysers</li>
+        <li>Icelandic culture is welcoming and inviting</li>
+    </ol>
+</div>
+    <footer>
+        <p>TK 2025</p>
+    </footer>
+
+    <!--Here is some Javascript that changes the colors of the images
+    back and form from color to monochrome to really help the images
+    of the Northern lights stand out.-->
+
+
+      <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const images = document.querySelectorAll('.iceland-image');
+            let currentIndex = 0;
+
+        function fadeImages() {
+         images.forEach((img, index) => {
+            if (index === currentIndex) {
+             img.classList.remove('monochrome');
+             img.classList.add('visible');
+                } 
+                
+                else {
+                    
+            img.classList.add('monochrome');
+            img.classList.remove('visible');
+                }
+                
+                });
+
+            currentIndex = (currentIndex + 1) % images.length;
+            }
+
+            fadeImages();
+            setInterval(fadeImages, 2000);
+        });
+    </script>
+
+</body>
+</html>

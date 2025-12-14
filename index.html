@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Chasing the Northern Lights</title>
+        <link rel="stylesheet" href="styles.css" type="text/css">
+    </head>
+   
+    <body>
+        <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="alaska.html">Alaska</a></li>
+            <li><a href="iceland.html">Iceland</a></li>
+            <li><a href="ireland.html">Ireland</a></li>
+            <li><a href="norway.html">Norway</a></li>
+        </ul>
+    </nav>
+<br>
+        <header>Chasing the Northern Lights</header>
+
+        <br><br>
+
+        <h1>The Allure of the Aurora Borealis</h1>
+
+        <div class="placescontainer">
+
+            <div class="location">
+
+                <h2>Alaska</h2>
+                <p>Alaskan Lights</p>
+                <img class="locationimage" src="Alaska.png" alt="Alaska Photo1"/>
+                <p class="hovermessage">The Sky is Happy</p>
+            </div>
+
+            <div class="location">
+                <h2>Iceland</h2>
+                <p>Icelandic Wonder</p>
+                <img class="locationimage" src="IcelandCover.jpg" alt="Iceland Norther Lights"/>
+                <p class="hovermessage">A Must See</p>
+            </div>
+
+            <div class="location">
+                <h2>Ireland</h2>
+                <p>Ireland has Lights Too</p>
+                <img class="locationimage" src="IrelandCover.jpg" alt="Ireland Norther Lights"/>
+                <p class="hovermessage">Extraordinary Skies</p>
+            </div>
+
+            <div class="location">
+                <h2>Norway</h2>
+                <p>Norwegian Northern Lights</p>
+                <img class="locationimage" src="Norway.png" alt="Norway Northern Lights"/>
+                <p class="hovermessage">Take a Dog Sled Ride</p>
+            </div>
+
+           
+
+         </div>
+        <br>
+    <div class="tablecontainer">
+    <h2>Where to see the Northern Lights</h2>
+        <table width="45%" style="border:solid; background-color: rgb(219, 243, 248);">
+            
+                <tr>
+                    <th>Country/State</th>
+                    <th>City/Town</th>
+                    <th>Best Time of Year</th>
+                </tr>
+            
+            
+                <tr>
+                    <td>Alaska</td>
+                    <td>Talkeeetna</td>
+                    <td>August-April</td>
+                </tr>
+                 <tr>
+                    <td>Iceland</td>
+                    <td>Þingvellir</td>
+                    <td>September-April</td>
+                </tr>
+                <tr>
+                    <td>Ireland</td>
+                    <td>Donegal </td>
+                    <td>October-April</td>
+                </tr>
+                <tr>
+                    <td>Norway</td>
+                    <td>Tromsø</td>
+                    <td>September-March</td>
+                </tr>
+                
+        </table>
+    </div>
+        <br><br>
+      
+        <br>
+
+ <div id="contact">
+    <h2>Contact</h2>
+    <form id="contactForm" onsubmit="return customMessage(event)">
+        <label for="usersName">Name:</label>
+        <input type="text" id="usersName" name="usersName" required><br>
+
+        <label for="enteredMessage">Message:</label>
+        <textarea id="enteredMessage" name="enteredMessage" required></textarea><br>
+
+        <button type="submit">Submit</button>
+    </form>
+    <div id="responseMessage" style="display:none;"></div>
+</div>
+
+<br><br>
+
+<footer>
+    <p>TK 2025</p>
+</footer>
+
+<script>
+    function customMessage(event) {
+        event.preventDefault();
+
+        let usersName = document.getElementById("usersName").value;
+        let enteredMessage = document.getElementById("enteredMessage").value;
+
+        let responseMessage = document.getElementById("responseMessage");
+        responseMessage.innerText = `Thank you, ${usersName}. Your message has been sent: '${enteredMessage}'`;
+        responseMessage.style.display = 'block';
+
+        document.getElementById("contactForm").reset();
+
+        return false;
+    }
+</script>
+
+    </body>
+
+</html>
